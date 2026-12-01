@@ -22,11 +22,11 @@
     "loc": "node test/loc.ts"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.66.0",
-    "@types/node": "^26.6.6",
-    "playwright": "^1.64.1",
+    "@cloudflare/vite-plugin": "^1.70.2",
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.0",
     "wrangler": "^4.145.0"
   },
   "dependencies": {
