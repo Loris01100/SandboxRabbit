@@ -30,7 +30,7 @@
     "wrangler": "^4.145.0"
   },
   "dependencies": {
-    "hono": "^4.13.14"
+    "hono": "^4.13.23"
   },
   "allowScripts": {
     "workerd@1.20260930.2": true,
